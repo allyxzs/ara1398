@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640">
+<rect width="900" height="640" fill="#160512"/>
+<text x="36" y="52" fill="#fdf4ff" font-family="sans-serif" font-size="27" font-weight="700">ARA 1398 — Internet Memory Explorer</text>
+<text x="36" y="82" fill="#f0abfc" font-family="sans-serif" font-size="16">10 nodes · 15 hyperlinks · 2 components · density 0.1667</text>
+<line x1="450.0" y1="105.0" x2="654.5" y2="253.6" stroke="#e879f9" stroke-width="1.8" opacity="0.75"/>
+<line x1="450.0" y1="105.0" x2="323.6" y2="493.9" stroke="#facc15" stroke-width="3.5" opacity="0.75"/>
+<line x1="450.0" y1="105.0" x2="576.4" y2="493.9" stroke="#e879f9" stroke-width="1.8" opacity="0.75"/>
+<line x1="576.4" y1="146.1" x2="245.5" y2="386.4" stroke="#e879f9" stroke-width="1.8" opacity="0.75"/>
+<line x1="576.4" y1="146.1" x2="576.4" y2="493.9" stroke="#e879f9" stroke-width="1.8" opacity="0.75"/>
+<line x1="450.0" y1="535.0" x2="576.4" y2="146.1" stroke="#e879f9" stroke-width="1.8" opacity="0.75"/>
+<line x1="654.5" y1="253.6" x2="245.5" y2="253.6" stroke="#facc15" stroke-width="3.5" opacity="0.75"/>
+<line x1="654.5" y1="253.6" x2="654.5" y2="386.4" stroke="#e879f9" stroke-width="1.8" opacity="0.75"/>
+<line x1="323.6" y1="493.9" x2="450.0" y2="105.0" stroke="#facc15" stroke-width="3.5" opacity="0.75"/>
+<line x1="245.5" y1="386.4" x2="450.0" y2="105.0" stroke="#e879f9" stroke-width="1.8" opacity="0.75"/>
+<line x1="654.5" y1="386.4" x2="576.4" y2="146.1" stroke="#e879f9" stroke-width="1.8" opacity="0.75"/>
+<line x1="654.5" y1="386.4" x2="450.0" y2="535.0" stroke="#e879f9" stroke-width="1.8" opacity="0.75"/>
+<line x1="654.5" y1="386.4" x2="654.5" y2="253.6" stroke="#e879f9" stroke-width="1.8" opacity="0.75"/>
+<line x1="576.4" y1="493.9" x2="450.0" y2="105.0" stroke="#e879f9" stroke-width="1.8" opacity="0.75"/>
+<line x1="576.4" y1="493.9" x2="450.0" y2="535.0" stroke="#e879f9" stroke-width="1.8" opacity="0.75"/>
+<circle cx="450.0" cy="105.0" r="31" fill="#d946ef" stroke="#fdf4ff" stroke-width="2"/>
+<text x="450.0" y="153.0" fill="#fae8ff" font-family="sans-serif" font-size="13" text-anchor="middle">archive (6)</text>
+<circle cx="576.4" cy="146.1" r="25" fill="#d946ef" stroke="#fdf4ff" stroke-width="2"/>
+<text x="576.4" y="188.1" fill="#fae8ff" font-family="sans-serif" font-size="13" text-anchor="middle">blog (4)</text>
+<circle cx="654.5" cy="253.6" r="25" fill="#d946ef" stroke="#fdf4ff" stroke-width="2"/>
+<text x="654.5" y="295.6" fill="#fae8ff" font-family="sans-serif" font-size="13" text-anchor="middle">home (4)</text>
+<circle cx="654.5" cy="386.4" r="25" fill="#d946ef" stroke="#fdf4ff" stroke-width="2"/>
+<text x="654.5" y="428.4" fill="#fae8ff" font-family="sans-serif" font-size="13" text-anchor="middle">webring (4)</text>
+<circle cx="576.4" cy="493.9" r="25" fill="#d946ef" stroke="#fdf4ff" stroke-width="2"/>
+<text x="576.4" y="535.9" fill="#fae8ff" font-family="sans-serif" font-size="13" text-anchor="middle">wiki (4)</text>
+<circle cx="450.0" cy="535.0" r="22" fill="#d946ef" stroke="#fdf4ff" stroke-width="2"/>
+<text x="450.0" y="574.0" fill="#fae8ff" font-family="sans-serif" font-size="13" text-anchor="middle">forum (3)</text>
+<circle cx="323.6" cy="493.9" r="19" fill="#d946ef" stroke="#fdf4ff" stroke-width="2"/>
+<text x="323.6" y="529.9" fill="#fae8ff" font-family="sans-serif" font-size="13" text-anchor="middle">mirror (2)</text>
+<circle cx="245.5" cy="386.4" r="19" fill="#d946ef" stroke="#fdf4ff" stroke-width="2"/>
+<text x="245.5" y="422.4" fill="#fae8ff" font-family="sans-serif" font-size="13" text-anchor="middle">photos (2)</text>
+<circle cx="245.5" cy="253.6" r="16" fill="#d946ef" stroke="#fdf4ff" stroke-width="2"/>
+<text x="245.5" y="286.6" fill="#fae8ff" font-family="sans-serif" font-size="13" text-anchor="middle">guestbook (1)</text>
+<circle cx="323.6" cy="146.1" r="13" fill="#701a75" stroke="#fdf4ff" stroke-width="2"/>
+<text x="323.6" y="176.1" fill="#fae8ff" font-family="sans-serif" font-size="13" text-anchor="middle">lost (0)</text>
+<text x="36" y="612" fill="#c084fc" font-family="sans-serif" font-size="13">local metadata only · no URL is ever fetched · yellow = bridge hyperlink</text>
+</svg>
